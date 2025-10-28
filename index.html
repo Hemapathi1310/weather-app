@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+  
+  <link rel="icon" type="image/x-icon" href="./assets/image/Screenshot 2025-10-16 120952.png">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Search box -->
+    <div class="search-box">
+      <input type="text" id="locationInput" placeholder="Enter Location" />
+      <button id="searchBtn">
+<i class="fa fa-search" style="font-size:24px"></i></button>
+    </div>
+
+    <!-- Weather card -->
+    <div class="weather-box">
+      <h2 id="cityName">Your Location</h2>
+      <hr>
+      <div class="weather-info">
+        <div class="details">
+          <p><i class="fas fa-map-marker-alt"></i> <span id="locationText">Location</span></p>
+          <p><i class="fas fa-calendar-alt"></i> <span id="dateTime">DateTime | Monday</span></p>
+          <h3><span id="tempC">30°C</span> | <span id="tempF">73°F</span></h3>
+          <h4 id="weatherCondition">Cloudy</h4>
+          <p>Humidity: <span id="humidity">60%</span></p>
+          <p>Precipitation: <span id="precip">4%</span></p>
+          <p>Wind Speed: <span id="wind">6.2 km/h</span></p>
+        </div>
+        <div class="weather-icon">
+          <img id="weatherImg" src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" alt="Weather Icon" />
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
